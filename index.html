@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blessing Esther Adejare | THE B.E.A</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        .bg-brand-blue { background-color: #003366; }
+        .text-brand-blue { color: #003366; }
+        .bg-brand-gold { background-color: #C5A02E; }
+        .text-brand-gold { color: #C5A02E; }
+        .border-brand-gold { border-color: #C5A02E; }
+        .hover-gold:hover { background-color: #A38425; }
+        
+        .hero-mesh {
+            background-color: #003366;
+            background-image: radial-gradient(at 0% 0%, hsla(210,100%,20%,1) 0, transparent 50%), 
+                              radial-gradient(at 50% 0%, hsla(45,75%,48%,0.15) 0, transparent 50%);
+        }
+        html { scroll-behavior: smooth; }
+
+        /* Editable Image Styles */
+        .image-input-container {
+            position: relative;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+        }
+        .image-input-container:hover {
+            background-color: #d1d5db;
+        }
+        .image-input-container input[type="file"] {
+            position: absolute;
+            inset: 0;
+            opacity: 0;
+            cursor: pointer;
+            z-index: 10;
+        }
+        .preview-img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: none;
+        }
+    </style>
+</head>
+<body class="text-gray-800 bg-white font-sans">
+
+    <!-- Navigation -->
+    <nav class="sticky top-0 z-50 bg-white shadow-sm flex items-center justify-between px-8 py-4 max-w-7xl mx-auto">
+        <div class="text-xl font-bold tracking-tight text-brand-blue">
+            Blessing Esther Adejare <span class="text-brand-gold">(THE B.E.A)</span>
+        </div>
+        <div class="hidden md:flex space-x-8 font-medium">
+            <a href="#vma" class="hover:text-brand-gold transition">VMA Services</a>
+            <a href="#empowerment" class="hover:text-brand-gold transition">Nurse Empowerment</a>
+            <a href="#workbook" class="hover:text-brand-gold transition">Workbook</a>
+        </div>
+        <a href="https://calendly.com/blessingadejareworks/30min" class="bg-brand-gold text-white px-6 py-2 rounded shadow-md hover-gold transition font-semibold">Book Now</a>
+    </nav>
+
+    <!-- Refined Hero Section -->
+    <header class="hero-mesh py-20 px-8 text-white">
+        <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+            <div>
+                <p class="text-brand-gold font-bold tracking-widest uppercase mb-4">Virtual Medical Assistant & Registered Nurse</p>
+                <p class="text-lg text-blue-100 mb-6 leading-relaxed">
+                    Committed to a mission in <strong>"Empowering Other Nurses To Thrive Beyond Nursing."</strong>
+                </p>
+                <h1 class="text-4xl font-bold mb-6">
+                    Helping You <span class="text-brand-gold">Thrive</span> Inside and Beyond the Clinic.
+                </h1>
+                <div class="inline-block bg-white bg-opacity-10 backdrop-blur-md border border-brand-gold p-4 rounded-lg mb-8">
+                    <p class="text-lg font-medium text-brand-gold">
+                        <i class="fas fa-shield-alt mr-2"></i> 
+                        A powerful combination of 1 year of Telehealth Administrative skills with 4 years of Clinical Expertise.
+                    </p>
+                </div>
+                <div class="flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-4">
+                    <a href="#vma" class="bg-brand-gold text-white px-8 py-4 rounded font-bold text-center hover-gold shadow-lg transition">VMA Support</a>
+                    <a href="#empowerment" class="bg-white text-brand-blue px-8 py-4 rounded font-bold text-center hover:bg-blue-50 transition">Nurse Empowerment</a>
+                </div>
+            </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- 1. Virtual Medical Services -->
+    <section id="vma" class="py-20 px-8 max-w-7xl mx-auto">
+        <div class="text-center mb-16">
+            <h2 class="text-brand-gold font-bold uppercase tracking-widest mb-2 font-semibold"</h2>
+            <h3 class="text-4xl font-bold text-brand-blue">Seamless Administrative Support to Healthcare Providers and Facilities</h3>
+            <p class="mt-4 text-gray-600 max-w-2xl mx-auto italic">Bridging the gap between clinical demands and administrative precision.</p>
+        </div>
+        
+        <div class="grid md:grid-cols-3 gap-8 mb-16">
+            <div class="bg-blue-50 p-6 rounded-xl border-t-4 border-brand-blue">
+                <h4 class="text-brand-blue font-bold mb-4 flex items-center">
+                    <i class="fas fa-user-md mr-2 text-brand-gold"></i> Patient Management
+                </h4>
+                <ul class="space-y-2 text-gray-700">
+                    <li>• Patient Appointment Scheduling</li>
+                    <li>• Patient Intake & Onboarding</li>
+                    <li>• Patient Virtual Assessment</li>
+                    <li>• Referral Coordination</li>
+                    <li>• Post-Consultation Follow-ups</li>
+                </ul>
+            </div>
+            <div class="bg-blue-50 p-6 rounded-xl border-t-4 border-brand-blue">
+                <h4 class="text-brand-blue font-bold mb-4 flex items-center">
+                    <i class="fas fa-laptop-medical mr-2 text-brand-gold"></i> Clinical Operations
+                </h4>
+                <ul class="space-y-2 text-gray-700">
+                    <li>• Accurate EHR/EMR Management</li>
+                    <li>• Medical Documentation</li>
+                    <li>• Inbound and Outbound Calls</li>
+                    <li>• Prescription Refill Prep</li>
+                    <li>• Lab Result Tracking & Notifications</li>
+                    <li>• Insurance Verification & Auth</li>
+                    <li>• Billing & Claims Support</li>
+                </ul>
+            </div>
+            <div class="bg-blue-50 p-6 rounded-xl border-t-4 border-brand-blue">
+                <h4 class="text-brand-blue font-bold mb-4 flex items-center">
+                    <i class="fas fa-tasks mr-2 text-brand-gold"></i> Telehealth Efficiency
+                </h4>
+                <ul class="space-y-2 text-gray-700">
+                    <li>• Seamless Telehealth Workflow</li>
+                    <li>• Compliance to HIPAA Rules and Regulations</li>
+                    <li>• Clear and Professional Communication</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="bg-brand-blue text-white p-10 rounded-2xl shadow-xl border-l-8 border-brand-gold text-center">
+            <h4 class="text-2xl font-bold mb-4 italic text-brand-gold">Focus on Healing, Not Paperwork.</h4>
+            <p class="mb-8 text-lg max-w-3xl mx-auto opacity-90">
+                If you want to offer quality care to your patient holistically without worries about the administrative duties, contact me. Let’s sort it out so you can focus on delivering excellent patient care.
+            </p>
+            <a href="mailto:blessingadejareworks@gmail.com" class="inline-block bg-brand-gold text-white px-10 py-4 rounded font-bold hover-gold transition">Delegate Your Admin Today</a>
+        </div>
+    </section>
+
+    <!-- 2. Nurse Empowerment Section -->
+    <section id="empowerment" class="py-20 bg-gray-50 px-8">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h2 class="text-3xl font-bold text-brand-blue italic mb-6 uppercase tracking-tight underline decoration-brand-gold">Empowering Other Nurses To Thrive Beyond Nursing</h2>
+                    <p class="text-gray-700 leading-relaxed mb-6">
+                        For over four years now, I have worked personally with 50 nurses in rediscovering identity, reigniting purpose and building personal and career capacity.
+                    </p>
+                    <div class="bg-white p-8 rounded-2xl shadow-sm border-t-4 border-brand-gold">
+                        <h4 class="text-xl font-bold text-brand-blue mb-4 underline decoration-brand-gold decoration-2">1:1 Clarity Session Values:</h4>
+                        <ul class="space-y-3">
+                            <li class="flex items-start"><i class="fas fa-check text-brand-gold mt-1 mr-3"></i><span><strong>Identity Rediscovery:</strong> Finding who you are beyond the clinical mask.</span></li>
+                            <li class="flex items-start"><i class="fas fa-check text-brand-gold mt-1 mr-3"></i><span><strong>VMA Transition:</strong> Leveraging your RN degree for virtual administrative excellence.</span></li>
+                            <li class="flex items-start"><i class="fas fa-check text-brand-gold mt-1 mr-3"></i><span><strong>Strategy & Alignment:</strong> Mapping your skills to high-impact career pivots.</span></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="space-y-6">
+                    <div class="bg-brand-blue p-8 rounded-xl text-white text-center shadow-lg">
+                        <h5 class="text-4xl font-black mb-1 text-brand-gold">50+</h5>
+                        <p class="font-bold">Nurses Personally Mentored</p>
+                    </div>
+                    <div class="bg-white border-2 border-brand-blue p-8 rounded-xl italic">
+                        "Your degree is a key that unlocks many doors. Let me show you which one to open next."
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Workbook Section -->
+    <section id="workbook" class="py-20 px-8 max-w-7xl mx-auto">
+        <div class="grid md:grid-cols-2 gap-16 items-center">
+            <div class="order-2 md:order-1">
+            
+                </div>
+            </div>
+            <div class="order-1 md:order-2">
+                <h3 class="text-3xl font-bold text-brand-blue mb-4">"THRIVE BEYOND THE NURSING WORLD"</h3>
+                <p class="text-lg text-gray-700 mb-6 leading-relaxed">
+                    A practical guide that has empowered over <strong>300+ nurses</strong> to discover themselves and thrive in and beyond nursing. This is your toolkit for rediscovering identity.
+                </p>
+                <div class="inline-block bg-brand-gold text-white px-6 py-2 rounded-full font-bold mb-8 shadow-sm">
+                    300+ Downloads & Counting
+               </div>
+                <br>
+                <a href="https://selar.com/thrive-beyond_the_nursing_world" target="_blank" class="bg-brand-blue text-white px-10 py-4 rounded font-bold text-lg hover:bg-opacity-90 transition shadow-xl block text-center md:inline-block uppercase tracking-wide">Download The Workbook</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Final CTA -->
+    <section class="py-24 bg-brand-blue text-white px-8 text-center">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-xl md:text-2xl mb-12 leading-relaxed italic opacity-90">
+                Either you are here to source for virtual administrative support or you seek for clarity in your nursing journey. Let's Sort It Out So You Can Focus on Excellence.
+            </h2>
+            
+            <div class="grid md:grid-cols-2 gap-8 mb-16">
+                <div class="bg-white bg-opacity-5 p-8 rounded-lg border border-blue-400">
+                    <i class="fab fa-linkedin text-brand-gold text-3xl mb-4"></i>
+                    <p class="font-bold mb-1">LinkedIn</p>
+                    <a href="https://www.linkedin.com/in/blessing-esther-adejare-87499323b" class="text-brand-gold hover:underline">Blessing Esther Adejare</a>
+                </div>
+                <div class="bg-white bg-opacity-5 p-8 rounded-lg border border-blue-400">
+                    <i class="fas fa-envelope text-brand-gold text-3xl mb-4"></i>
+                    <p class="font-bold mb-1">Email</p>
+                    <a href="mailto:blessingadejareworks@gmail.com" class="text-brand-gold hover:underline">blessingadejareworks@gmail.com</a>
+                </div>
+            </div>
+
+            <div class="flex flex-col sm:flex-row justify-center items-center space-y-4 sm:space-y-0 sm:space-x-6">
+                <a href="https://calendly.com/blessingadejareworks/30min" class="bg-brand-gold text-white px-12 py-5 rounded-full text-xl font-black shadow-2xl hover-gold transition transform hover:scale-105">
+                    BOOK A CALL
+                </a>
+                <span class="text-xl font-bold text-brand-gold">OR</span>
+                <a href="mailto:blessingadejareworks@gmail.com" class="border-2 border-white text-white px-12 py-5 rounded-full text-xl font-black hover:bg-white hover:text-brand-blue transition transform hover:scale-105">
+                    EMAIL ME NOW
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-12 text-center text-gray-500 text-sm">
+        <p class="font-bold text-brand-blue mb-2 uppercase tracking-widest">Blessing Esther Adejare (THE B.E.A)</p>
+        <p>&copy; 2026 | Registered Nurse & Virtual Medical Assistant.</p>
+    </footer>
+
+    <script>
+        function handleImageUpload(input, previewId, textId) {
+            const file = input.files[0];
+            if (file) {
+                const reader = new FileReader();
+                reader.onload = function(e) {
+                    const preview = document.getElementById(previewId);
+                    const placeholderText = document.getElementById(textId);
+                    
+                    preview.src = e.target.result;
+                    preview.style.display = 'block';
+                    placeholderText.style.display = 'none';
+                }
+                reader.readAsDataURL(file);
+            }
+        }
+    </script>
+</body>
+</html>
